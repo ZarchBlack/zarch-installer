@@ -9,7 +9,7 @@
 Boot into any Arch Linux live ISO, then run:
 
 ```bash
-bash <(curl -fsSL https://zarchblack.pages.dev/install)
+bash <(curl -fsSL https://raw.githubusercontent.com/ZarchBlack/zarch-installer/main/install.sh)
 ```
 
 Or, if you are using the official ZarchBlack ISO, the installer is already available.

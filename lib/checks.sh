@@ -8,7 +8,7 @@ check_root() {
     if [[ ${EUID:-0} -ne 0 ]]; then
         echo -e "${RED}Error: This script must be run as root.${NC}"
         echo ""
-        echo "  sudo bash <(curl -fsSL https://zarchblack.pages.dev/install)"
+        echo "  sudo bash <(curl -fsSL https://raw.githubusercontent.com/ZarchBlack/zarch-installer/main/install.sh)"
         exit 1
     fi
 }

@@ -24,7 +24,7 @@ show_header() {
             "⚡ ${INSTALLER_NAME} v${VERSION} ⚡" \
             "" \
             "A modern Arch Linux installer — KDE Plasma + ZarchBlack" \
-            "https://zarchblack.pages.dev"
+            "https://github.com/ZarchBlack/zarch-installer"
     else
         echo -e "${PURPLE}"
         echo "╔══════════════════════════════════════════════════════════════════════╗"

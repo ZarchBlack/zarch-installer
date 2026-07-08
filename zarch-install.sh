@@ -15,7 +15,7 @@
 #
 # Author: ZarchBlack Team
 # License: GPL-3.0
-# Usage:  bash <(curl -fsSL https://zarchblack.pages.dev/install)
+# Usage:  bash <(curl -fsSL https://raw.githubusercontent.com/ZarchBlack/zarch-installer/main/install.sh)
 #
 # ============================================================
 

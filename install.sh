@@ -2,7 +2,7 @@
 # ============================================================
 # ZarchBlack Installer — install.sh
 # Entry point: install dependencies then launch zarch-install.sh
-# Usage: bash <(curl -fsSL https://zarchblack.pages.dev/install)
+# Usage: bash <(curl -fsSL https://raw.githubusercontent.com/ZarchBlack/zarch-installer/main/install.sh)
 # ============================================================
 
 set -Eeuo pipefail
@@ -13,7 +13,7 @@ CYAN='\033[0;36m'; PURPLE='\033[0;35m'; NC='\033[0m'
 # ── Root check ─────────────────────────────────────────────
 if [[ ${EUID:-0} -ne 0 ]]; then
     echo -e "${RED}Error: run as root.${NC}"
-    echo "  sudo bash <(curl -fsSL https://zarchblack.pages.dev/install)"
+    echo "  sudo bash <(curl -fsSL https://raw.githubusercontent.com/ZarchBlack/zarch-installer/main/install.sh)"
     exit 1
 fi
 
@@ -33,7 +33,7 @@ echo "  ╚═══██╗██╔══██║██╔══██╗█
 echo " ██████╔╝██║  ██║██║  ██║╚██████╗██║  ██║"
 echo " ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝"
 echo -e "${NC}"
-echo -e "${CYAN}  ZarchBlack Installer — https://zarchblack.pages.dev${NC}"
+echo -e "${CYAN}  ZarchBlack Installer — https://github.com/ZarchBlack/zarch-installer${NC}"
 echo ""
 echo -e "${GREEN}  Checking dependencies...${NC}"
 echo ""
