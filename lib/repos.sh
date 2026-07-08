@@ -26,9 +26,9 @@ _import_chaotic_key() {
 
 # ── Apply pacman.conf options (on live ISO during pacstrap) ──
 add_temp_repos() {
-    # Enable multilib
-    sed -i '/^#\[multilib\]/{N;s/#\[multilib\]\n#Include/[multilib]\nInclude/}' \
-        /etc/pacman.conf
+    # Enable multilib (handles both immediate and blank-line separated formats)
+    sed -i '/^#\[multilib\]/{n;s/^#Include/Include/}' /etc/pacman.conf
+    sed -i 's/^#\[multilib\]/[multilib]/' /etc/pacman.conf
 
     # ZarchBlack repo
     if ! grep -q "\[zarchblack-repo\]" /etc/pacman.conf; then
@@ -65,8 +65,9 @@ EOF
 add_system_repos() {
     local conf="$MOUNTPOINT/etc/pacman.conf"
 
-    # Enable multilib
-    sed -i '/^#\[multilib\]/{N;s/#\[multilib\]\n#Include/[multilib]\nInclude/}' "$conf"
+    # Enable multilib (handles both immediate and blank-line separated formats)
+    sed -i '/^#\[multilib\]/{n;s/^#Include/Include/}' "$conf"
+    sed -i 's/^#\[multilib\]/[multilib]/' "$conf"
 
     # ZarchBlack repo
     if ! grep -q "\[zarchblack-repo\]" "$conf"; then
