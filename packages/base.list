@@ -1,0 +1,114 @@
+# ZarchBlack Installer — Base System Package List
+# Used as reference for pacstrap in lib/base.sh
+# ──────────────────────────────────────────────
+
+# === KERNELS ===
+linux-zen
+linux-zen-headers
+linux
+linux-headers
+linux-firmware
+mkinitcpio
+
+# === BASE ===
+base
+base-devel
+
+# === MICROCODE (auto-detected at runtime) ===
+# intel-ucode
+# amd-ucode
+
+# === BOOTLOADER ===
+grub
+efibootmgr
+os-prober
+update-grub
+grub-hooks
+
+# === FILESYSTEMS ===
+btrfs-progs
+dosfstools
+e2fsprogs
+xfsprogs
+gptfdisk
+
+# === CORE UTILITIES ===
+sudo
+nano
+vim
+git
+wget
+curl
+
+# === NETWORKING ===
+networkmanager
+iw
+iwd
+wpa_supplicant
+ppp
+dhcpcd
+openssh
+openvpn
+dnsmasq
+dhclient
+avahi
+nss-mdns
+net-tools
+modemmanager
+wireless-regdb
+wireless_tools
+
+# === BLUETOOTH ===
+bluez
+bluez-libs
+bluez-utils
+bluez-tools
+
+# === AUDIO (PipeWire) ===
+pipewire
+wireplumber
+pipewire-jack
+pipewire-audio
+lib32-pipewire
+alsa-utils
+alsa-plugins
+alsa-firmware
+pavucontrol-qt
+libdvdcss
+
+# === GSTREAMER ===
+gstreamer
+gst-libav
+gst-plugins-bad
+gst-plugins-base
+gst-plugins-ugly
+gst-plugins-good
+gst-plugin-pipewire
+
+# === PRINTING ===
+cups
+hplip
+print-manager
+
+# === XORG / WAYLAND ===
+xorg-apps
+xorg-xinit
+xorg-server
+xorg-xwayland
+libinput
+xf86-input-libinput
+
+# === BTRFS SNAPSHOTS (only on btrfs) ===
+snapper
+grub-btrfs
+inotify-tools
+
+# === OPTIONAL (non-fatal) ===
+fwupd
+sof-firmware
+linux-firmware-intel
+orca
+iio-sensor-proxy
+game-devices-udev
+xf86-input-evdev
+xf86-input-synaptics

@@ -1,0 +1,18 @@
+# ZarchBlack Installer — ZarchBlack-specific Package List
+# Packages from [zarchblack-repo] installed during Phase 2
+# ──────────────────────────────────────────────────────────
+
+# === CORE ZARCHBLACK PACKAGES ===
+zarchblack-keyring           # GPG keyring for zarchblack-repo
+zarchblack-welcome           # First-run welcome application
+zarchblack-plasma-config     # KDE Plasma configuration & settings
+zarchblack-sddm-theme        # SDDM login screen theme
+zarchblack-plymouth          # Plymouth boot splash
+zarchblack-wallpapers        # Official ZarchBlack wallpapers
+zarchblack-icons             # ZarchBlack icon pack
+zarchblack-neofetch          # Custom neofetch configuration
+zarchblack-zsh-config        # ZSH configuration & aliases
+
+# === OPTIONAL ZARCHBLACK ===
+zarchblack-hacking           # Cybersecurity & pentesting toolkit
+                             # (user selected during installation)
