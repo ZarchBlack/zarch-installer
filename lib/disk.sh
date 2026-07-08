@@ -298,6 +298,15 @@ partition_disk() {
         CONFIG[root_part]="${p}2"
     fi
 
+    # Wait for partitions to appear (udev delay)
+    for i in {1..10}; do
+        local ready=true
+        [[ -n "${CONFIG[boot_part]}" && ! -b "${CONFIG[boot_part]}" ]] && ready=false
+        [[ ! -b "${CONFIG[root_part]}" ]] && ready=false
+        $ready && break
+        sleep 1
+    done
+
     [[ -n "${CONFIG[boot_part]}" && ! -b "${CONFIG[boot_part]}" ]] && {
         echo "ERROR: Boot partition ${CONFIG[boot_part]} not ready"; lsblk "$disk"; exit 1; }
     [[ ! -b "${CONFIG[root_part]}" ]] && {
