@@ -91,7 +91,7 @@ if [[ -z "$SCRIPT_DIR" || ! -f "${SCRIPT_DIR}/zarch-install.sh" ]]; then
     _download() {
         local remote="$1" local_path="$2"
         if ! curl -fsSL --retry 3 --retry-delay 2 \
-                "${REPO_BASE}/${remote}" -o "$local_path"; then
+                "${REPO_BASE}/${remote}?t=$RANDOM" -o "$local_path"; then
             echo -e "${RED}  Failed to download: ${remote}${NC}"
             exit 1
         fi
