@@ -311,6 +311,8 @@ partition_disk() {
         echo "ERROR: Boot partition ${CONFIG[boot_part]} not ready"; lsblk "$disk"; exit 1; }
     [[ ! -b "${CONFIG[root_part]}" ]] && {
         echo "ERROR: Root partition ${CONFIG[root_part]} not ready"; lsblk "$disk"; exit 1; }
+
+    return 0
 }
 
 # ── setup_encryption ─────────────────────────────────────────
